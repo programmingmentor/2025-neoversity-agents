@@ -3,7 +3,7 @@
 theme: default
 # random image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
-background: https://cover.sli.dev
+background: /bg-first-slide.png
 # some information about your slides (markdown enabled)
 title: Як перетворити LLM на агента?
 info: |
@@ -32,13 +32,13 @@ overviewSnapshots: true
   </span>
 </div>
 
-<div class="m-6 flex gap-2 fixed bottom-0 left-0">
+<!-- <div class="m-6 flex gap-2 fixed bottom-0 left-0">
   <a href="https://www.youtube.com/c/programmingmentorua">
     <div class="h-8 w-8">
       <img src="/pm-logo.jpg" class="h-full w-full rounded-full"/>
     </div>
   </a>
-</div>
+</div> -->
 
 <style>
   a {
@@ -73,7 +73,7 @@ image: /vyacheslav-koldovskyy.png
 ---
 layout: center
 ---
-
+ 
 # Чому ми говоримо про агенти?
 
 ---
@@ -592,7 +592,7 @@ https://orm.drizzle.team/llms.txt
 - ...
 
 ---
-## layout: end
+layout: end
 ---
 
 # Thank you!
