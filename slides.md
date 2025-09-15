@@ -5,9 +5,9 @@ theme: default
 # like them? see https://unsplash.com/collections/94734566/slidev
 background: https://cover.sli.dev
 # some information about your slides (markdown enabled)
-title: Найкращі практики розробки з AI агентами
+title: Як перетворити LLM на агента?
 info: |
-  ## Подія SoftServe Academy: виступ + багато нетворкінгу
+  ## Як перетворити LLM на агента?
 
 # apply unocss classes to the current slide
 class: text-center
@@ -78,9 +78,9 @@ layout: center
 
 ---
 
-# Найпростіше використання: промпт + LLM = код
+# Найпростіше використання LLM
 
-<div class="w-full flex justify-center">
+<div class="w-full flex justify-center mt-20">
   <img src="/how-works-prompt-llm-result.png" class="w-4/5"/>
 </div>
 
@@ -88,16 +88,16 @@ layout: center
 
 # Промт - це значно більше, ніж просто команда для LLM
 
-<div class="w-full flex justify-center">
-  <img src="/how-works-prompt-expanded-llm-code.png" class="w-4/5"/>
+<div class="w-full flex justify-center mt-20">
+  <img src="/how-works-prompt-expanded.png" class="w-4/5"/>
 </div>
 
 ---
 
 # Агентний цикл
 
-<div class="w-full flex justify-center">
-  <img src="/how-works-simple-agent.png" class="w-4/5"/>
+<div class="w-full flex justify-center mt-20">
+  <img src="/how-works-agent-simple.png" class="w-4/5"/>
 </div>
 
 ---
