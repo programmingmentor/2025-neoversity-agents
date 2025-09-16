@@ -3,7 +3,7 @@
 theme: default
 # random image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
-background: /bg-first-slide.png
+background: https://cover.sli.dev
 # some information about your slides (markdown enabled)
 title: Як перетворити LLM на агента?
 info: |
@@ -61,7 +61,7 @@ image: /vyacheslav-koldovskyy.png
 
 # В'ячеслав Колдовський
 
-- Ph.D, доцент
+- Ph.D, доцент в IT STEP University
 - 20+ років в IT
 - SoftServe Academy Competence Manager
 - Certified Google Cloud Professional Architect, nVidia Generative AI LLMs Associate
@@ -73,7 +73,7 @@ image: /vyacheslav-koldovskyy.png
 ---
 layout: center
 ---
- 
+
 # Чому ми говоримо про агенти?
 
 ---
@@ -94,7 +94,7 @@ layout: center
 
 ---
 
-# Агентний цикл
+# Найпростіший агент
 
 <div class="w-full flex justify-center mt-20">
   <img src="/how-works-agent-simple.png" class="w-4/5"/>
@@ -104,7 +104,7 @@ layout: center
 
 # Агент з інструментами
 
-<div class="w-full flex justify-center">
+<div class="w-full flex justify-center mt-20">
   <img src="/how-works-modern-agent.png" class="w-4/5"/>
 </div>
 
@@ -112,8 +112,16 @@ layout: center
 
 # Агент з інструментами та пам'яттю
 
-<div class="w-full flex justify-center">
+<div class="w-full flex justify-center mt-20">
   <img src="/how-works-modern-agent-with-memory.png" class="w-4/5"/>
+</div>
+
+---
+
+# Анімація роботи агента
+
+<div class="w-full flex justify-center mt-20">
+  <img src="/agent-loop-animation.gif" class="w-4/5"/>
 </div>
 
 ---
@@ -151,6 +159,8 @@ layout: center
 
 # Що таке Context Engineering?
 
+<div class="mt-20"></div>
+
 > Context engineering is building dynamic systems to provide the right information and tools in the right format such that the LLM can plausibly accomplish the task.
 >
 > Інженерія контексту — це побудова динамічних систем, які надають потрібну інформацію та інструменти у правильному форматі, щоб LLM могла правдоподібно виконати завдання.
@@ -161,7 +171,7 @@ layout: center
 
 # Як Context Engineering співвідноситься з іншими навичками?
 
-<div class="w-full flex justify-center">
+<div class="w-full flex justify-center mt-20">
   <img src="/context-engineering.png" class="w-4/5"/>
 </div>
 
@@ -171,11 +181,63 @@ layout: center
 
 ## Наскільки дорого може коштувати користуватися агентами?
 
-<div class="flex justify-center">
+<div class="flex justify-center mt-5">
   <Tweet class="w-1/2" id="1964819755644412087" />
 </div>
 
 ---
+layout: center
+---
+
+# Фреймворки для розробки агентів
+
+---
+
+# Популярні фреймворки/платформи/SDK
+
+- LangChain
+- LangGraph
+- LlamaIndex
+- n8n
+- SmolAgents
+- HumanLayer
+- OpenAI Agents SDK
+- OpenAI Swarm
+- CrewAI
+- ...
+- розробка без фреймворків
+
+---
+
+# LangChan
+
+---
+layout: center
+---
+
+# 12-Factor Agents - Principles for building reliable LLM applications
+
+---
+
+# Agentic RAG
+
+---
+
+# Що таке RAG і навіщо він потрібен?
+
+Коли ми задаємо питання LLM-моделі, вона використовує лише свої власні general knowledge.
+
+General knowledge - це все, що знає LLM-модель про світ, але є кілька ключових недоліків:
+
+1. Модель не знає про свіжі дані після cutoff date.
+2. General knowledge розподілені нерівномірно і деяку інформацію вона знає добре, а деяку погано і галюцинує.
+3. Не знає про специфічні дані конкретної компанії, проєкту і т.д.
+
+RAG - один зі способів вирішення цих проблем.
+
+---
+
+https://github.com/humanlayer/12-factor-agents/blob/main/README.md
 
 # Чому агенти не завжди роблять те, що нам потрібно?
 
@@ -602,5 +664,5 @@ layout: end
 </div>
 
 <div class="w-full flex justify-center">
-  <a href="https://programmingmentor.github.io/2025-slidev-coding-agents/">https://programmingmentor.github.io/2025-slidev-coding-agents/</a>
+  <a href="https://programmingmentor.github.io/2025-neoversity-agents/">https://programmingmentor.github.io/2025-neoversity-agents/</a>
 </div>

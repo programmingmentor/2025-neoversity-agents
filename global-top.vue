@@ -7,11 +7,11 @@
       "
     />
 
-    <div class="ssa-logo-global" v-if="$slidev.nav.currentLayout !== 'end'">
+    <!-- <div class="ssa-logo-global" v-if="$slidev.nav.currentLayout !== 'end'">
       <a href="https://career.softserveinc.com/uk-ua/softserve-academy">
         <img src="/ssa-logo-white.svg" alt="SoftServe Academy Logo" />
       </a>
-    </div>
+    </div> -->
   </div>
 </template>
 
