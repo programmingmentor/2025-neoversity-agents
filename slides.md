@@ -176,6 +176,13 @@ layout: center
 </div>
 
 ---
+
+# Чому Context Engineering важливий для розробки агентів?
+
+- Незважаючи на те, що моделі підтримують все більше контексту, це не означає, що вони можуть використовувати його ефективно.
+- Найкращі результати отримуються коли в контексті є виключно релевантна інформація і водночас немає нічого зайвого.
+
+---
 layout: center
 ---
 
@@ -198,24 +205,43 @@ layout: center
 - LangChain
 - LangGraph
 - LlamaIndex
-- n8n
 - SmolAgents
 - HumanLayer
 - OpenAI Agents SDK
 - OpenAI Swarm
 - CrewAI
+- n8n
 - ...
 - розробка без фреймворків
 
 ---
 
-# LangChan
+# LangChain
+
+---
+
+# Розробка без фреймворків
+
+- Дуже корисно щоб повчитися
+- Максимальна гнучкість і контроль над кодом
+- Можна використовувати будь-які мови програмування, платформи і т.д.
+- Без зайвих залежностей (немає проблем з ліцензіями, версіями, оновленнями, вразливостями бібліотек і т.д.)
+- Код гарно генерується за допомогою AI :)
+- Більше підходить для простих завдань
 
 ---
 layout: center
 ---
 
 # 12-Factor Agents - Principles for building reliable LLM applications
+
+<div class="w-full flex justify-center mt-5">
+  <img src="/12fa.png" class="w-1/2"/>
+</div>
+
+<div class="w-full flex justify-center mt-4">
+  <a href="https://hlyr.dev/12fa" target="_blank">https://hlyr.dev/12fa</a>
+</div>
 
 ---
 
@@ -237,427 +263,58 @@ RAG - один зі способів вирішення цих проблем.
 
 ---
 
-https://github.com/humanlayer/12-factor-agents/blob/main/README.md
+# Яка основна проблема у RAG?
 
-# Чому агенти не завжди роблять те, що нам потрібно?
-
-<v-click>
-Промпт: згенеруй аплікацію для ведення витрат.
-</v-click>
+Якщо ми не знайдемо коректний і релевантний контекст, то модель дасть некоректну відповідь, може прогалюцинувати і користувач не завжди про це здогадається.
 
 ---
 
-# Що найважливіше навчитися робити?
+# Як це вирішує Agentic RAG?
 
-<v-click>
-Детально пояснювати те, що саме нам потрібно.
-</v-click>
-
----
-
-# Spec Driven Development
-
-Основні принципи:
-
-- **Specifications as the Lingua Franca**  
-  Специфікації — головний артефакт, код лише їх вираз
-
-- **Executable Specifications**  
-  Специфікації достатньо точні, щоб генерувати робочі системи
-
-- **Continuous Refinement**  
-  Постійна перевірка на неоднозначності, суперечності та прогалини
-
-- **Research-Driven Context**  
-  Автоматичний збір контексту: сумісність, продуктивність, безпека
-
-- **Bidirectional Feedback**  
-  Метрики й інциденти з продакшну оновлюють специфікації
-
-- **Branching for Exploration**  
-  Можливість створювати кілька імплементацій з однієї специфікації
+- Агент підключається на етапі індексації
+- Пошук релевантного контексту може бути багатокроковим
+- Агент приймає рішення чи достатньо йому контексту
+- Може використовувати інші інструменти для отримання більш релевантного контексту
+- Процес адаптивний
 
 ---
-
-# Як це працює?
-
-- Write the Spec – Визначити вимоги, критерії приймання та цілі дизайну.
-- Implement & Test – Створити код відповідно до специфікації; вивести тести з критеріїв приймання.
-- Iterate – Удосконалювати специфікацію та імплементацію разом.
-- Maintain & Document – Тримати специфікацію актуальною; вона залишається довідковою точкою проєкту.
-
----
-
-# Kiro
 
 <div class="w-full flex justify-center">
-  <img src="/kiro.png" class="w-4/5"/>
+  <img src="/n8n-agentic-rag.png" class="w-4/5"/>
+</div>
+
+<div class="w-full flex justify-center mt-4">
+  <a href="https://blog.n8n.io/agentic-rag/" target="_blank">https://blog.n8n.io/agentic-rag/</a>
 </div>
 
 ---
-
-# Kiro
 
 <div class="w-full flex justify-center">
-  <img src="/kiro-requirements.png" class="w-4/5"/>
+  <img src="/n8n-agentic-rag-sample.png" class="w-4/5"/>
 </div>
 
 ---
 
-# Kiro
+# CAG - альтернатива RAG
 
-<div class="w-full flex justify-center">
-  <img src="/kiro-design.png" class="w-4/5"/>
-</div>
-
----
-
-# Kiro
-
-<div class="w-full flex justify-center">
-  <img src="/kiro-implementation.png" class="w-4/5"/>
-</div>
+- CAG - Cache Augmented Generation
+- Дозволяє завантажити і закешувати контекст
+- Підходить для статичних даних, які поміщаються в контекстне вікно моделі
+- Може не заміняти RAG, а використовуватися разом з ним
 
 ---
 
-# Kiro
-
-<div class="w-full flex justify-center">
-  <img src="/kiro-implementing-task.png" class="w-4/5"/>
-</div>
-
----
-
-# Анонс у блозі GitHub
-
-<div class="w-full flex justify-center">
-  <img src="/github-blog.png" class="w-4/5"/>
-</div>
-
----
-
-# GitHub Spec Kit
-
-<div class="w-full flex justify-center">
-  <img src="/github-spec-kit.png" class="w-4/5"/>
-</div>
-
----
-
-## Як стартувати зі Spec Kit
-
-```bash
-# 1) Ініціалізація CLI
-uvx --from git+https://github.com/github/spec-kit.git specify init <PROJECT_NAME>
-
-# 2) Формулюємо специфікацію
-/specify ... (що будуємо і чому)
-
-# 3) Плануємо технічну імплементацію
-/plan ... (стек, архітектура)
-
-# 4) Розбиваємо на кроки та імплементуємо
-/tasks ... → просимо агента виконати
-```
-
----
-
-# GitHub Spec Kit - файли і команди, результат /specify
-
-<div class="w-full flex justify-center">
-  <img src="/github-spec-kit-init.png" class="w-4/5"/>
-</div>
-
----
-
-# GitHub Spec Kit - research
-
-<div class="w-full flex justify-center">
-  <img src="/github-spec-kit-research.png" class="w-4/5"/>
-</div>
-
----
-
-## SDD і фази розробки
-
-| Фаза                     | Фокус                   | Що робимо                                    |
-| ------------------------ | ----------------------- | -------------------------------------------- |
-| 0→1 (Greenfield)         | Створення з нуля        | Вимоги → специфікація → план → імплементація |
-| Креативні дослідження    | Паралельні реалізації   | Порівняння стеків, UX‑підходів               |
-| Ітеративне вдосконалення | Модернізація brownfield | Додавання фіч, рефакторинг, адаптація        |
-
----
-
-## Експерименти з SDD
-
-- **Обираємо технології** – генерація проєктів у різних стеках
-- **Обмеження бізнесу** – дизайн‑системи, комплаєнс, платформи
-- **Гіпотези про UX/UI** – різні когорти та стилі UX/UI
-- **Будь-які інші експерименти** – паралельні варіанти, апгрейди й модернізації
-
----
-
-## Що потрібно для роботи з Spec Kit?
-
-- Linux/macOS або WSL2 на Windows
-- AI‑кодер: Claude Code, GitHub Copilot чи Gemini CLI
-- **uv** (менеджер пакетів), **Python 3.11+**, **Git**
-
----
-
-## Приклад промптів
-
-**/specify**
-
-> Створити застосунок для організації фотоальбомів з переглядом плиткою і перетягуванням альбомів.
-
-**/plan**
-
-> Мінімалістичний стек: Vite + HTML/CSS/JS; зберігання локально в SQLite; без завантаження фото в зовнішні сервіси.
-
----
-
-## Структура папок (приклад)
-
-```
-project/
-  memory/
-  scripts/
-  specs/
-    001-<feature>/
-    spec.md
-  templates/
-    CLAUDE-template.md
-    plan-template.md
-    spec-template.md
-    tasks-template.md
-```
-
----
-layout: section
----
-
-# Лайфхаки
-
----
-layout: fact
----
-
-Ланцюжок: Repomix -> ChatGPT (Gemini) -> Cursor
-
----
-
-# Repomix
-
-<div class="w-full flex justify-center">
-  <img src="/repomix.png" class="w-4/5"/>
-</div>
-
----
-
-# Керування агентами: основні принципи
-
-- Ясна мета, обмеження, критерії приймання
-- Малі кроки, короткі контексти, відкат та відновлення
-- Права доступу й інструменти: allowlist, dry-run, approvals
-- План/Дія: режими Plan/Act, контроль бюджету і таймаутів
-- Логи, артефакти, відтворюваність (reproducibility)
-
----
-
-# Контекст і знання
-
-- За потреби явно керуємо контекстом, додаємо необхідне
-- Документація - додаємо в правила, використовуємо @docs, MCP context7
-- Під час використання MCP не перегружаємо інструментами
-- Забагато контексту - не завжди добре
-
----
-
-# Безпека і контроль
-
-- Sandbox, white/black list для команд, захист видалення файлів
-- Secret management, .cursoringore
-- Перевірка diff перед виконанням
-- Обережне використання MCP
-
----
-
-# Щоб не ламався код
-
-- TDD з агентом: тести → код → фікси
-- Лінт/типи/тести на кожний крок, швидкий зворотний зв'язок
-- Local History/гілки для безпечних експериментів
-- Короткі кроки
-
----
-
-# Рейтинг LLM
-
-<div class="w-full flex justify-center">
-  <img src="/chatbot-arena-language.png" class="w-4/5"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://lmarena.ai/">https://lmarena.ai/</a>
-</div>
-
----
-
-# LOC to LLM tokens
-
-## React:
-
-- **React jsx (100 lines):** 700 tokens
-- **React jsx (200 lines):** 1,500 tokens
-
-## SQL:
-
-- **SQL script (100 lines):** 1,150 tokens
-- **SQL script (200 lines):** 2,500 tokens
-
-## Python:
-
-- **Python source code file (100 lines):** 1,000 tokens
-- **Python source code file (200 lines):** 1,700 tokens
-
-Source https://prompt.16x.engineer/blog/chatgpt-context-window-token-limit
-
----
-
-# MCP - Model Context Protocol
-
-<div class="w-full flex justify-center">
-  <img src="/mcp.png" class="w-4/5"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://modelcontextprotocol.io/">https://modelcontextprotocol.io/</a>
-</div>
-
----
-
-# MCP.so
-
-<div class="w-full flex justify-center">
-  <img src="/mcp-list.png" class="w-1/2"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://mcp.so/">https://mcp.so/</a>
-</div>
-
----
-
-<div class="w-full h-full flex justify-center items-center">
-  <h1 class="text-center">Tips, Tricks and Resources</h1>
-</div>
-
----
-
-# Cursor Rules
-
-<div class="w-full flex justify-center">
-  <img src="/cursor-rules.png" class="w-2/3"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://docs.cursor.com/context/rules-for-ai">https://docs.cursor.com/context/rules-for-ai</a>
-</div>
-
----
-
-# Cursor.directory
-
-<div class="w-full flex justify-center">
-  <img src="/cursor-directory.png" class="w-4/5"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://cursor.directory/">https://cursor.directory/</a>
-</div>
-
----
-
-# llms.txt
-
-<div class="w-full flex justify-center">
-  <img src="/llms-txt.png" class="w-1/2"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://llmstxt.org/">https://llmstxt.org/</a>
-</div>
-
----
-
-# Drizzle ORM llms.txt
-
-<Tweet scale="0.65" id="1896981123559002158" class="w-3/4"/>
-
-https://orm.drizzle.team/llms.txt
-
----
-
-# Plan Mode
-
-<div class="w-full flex justify-center">
-  <img src="/cursor-plan-mode.png" class="w-1/2"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://forum.cursor.com/t/plan-vs-act-mode-xml-prompt/50996">https://forum.cursor.com/t/plan-vs-act-mode-xml-prompt/50996</a>
-</div>
-
----
-
-# Docs
-
-<div class="w-full flex justify-center">
-  <img src="/cursor-docs.png" class="w-3/4"/>
-</div>
-
-<div class="w-full flex justify-center">
-  <a href="https://docs.cursor.com/context/@-symbols/@-docs">https://docs.cursor.com/context/@-symbols/@-docs</a>
-</div>
-
----
-
-# TDD
-
-# Prompt:
-
-## create ...
-
-## write tests first, then the code, then update code until tests pass
-
----
-
-# Local History Plugin
-
-<div class="w-full flex justify-center">
-  <img src="/local-history.png" class="w-1/2"/>
-</div>
-
----
-
-# Типові проблеми з агентами
-
-- Breaking code changes
-- Hallucinations and incorrect solutions
-- Deadlocks
-- Limited knowledge of new libraries/frameworks
-- Issues with large codebases
-- Issues with security
-- Speed of development
-- Cost of usage
-- ...
+# Fine-tuning LLM як альтернатива RAG
+
+- Підходить для даних, що рідко змінюються
+- Може бути складно в реалізації і підтримці
+- 
 
 ---
 layout: end
 ---
 
-# Thank you!
+# Дякую за увагу!
 
 <div class="flex justify-center w-full h-30 items-center">
   <img src="/slides-qr.png" class="w-25 h-25"/>
