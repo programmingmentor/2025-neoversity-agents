@@ -201,7 +201,7 @@ layout: center
 - OpenAI Agents SDK
 - OpenAI Swarm
 - CrewAI
-- HumanLayer
+- AutoGen
 - n8n
 - ...
 - розробка без фреймворків
@@ -267,6 +267,16 @@ layout: center
 - Python-фреймворк для multi-agent автоматизації без залежності від LangChain.
 - Концепції: Crews, Flows, guardrails, memory, інструменти.
 - Інтеграції, visibility, HITL.
+
+---
+
+# AutoGen
+
+- Відкритий фреймворк для побудови multi-agent застосунків (LLM-to-LLM + human-in-the-loop).
+- Модель роботи – «автоматизований чат» між агентами з підтримкою інструментів і виконання коду.
+- Підтримує автономне виконання та втручання людини під час діалогу.
+- AutoGen Studio – low-code інтерфейс для швидкого прототипування, налагодження та оцінювання агентів.
+- Екосистема розширень; кросмовна підтримка Python і .NET.
 
 ---
 
