@@ -61,11 +61,11 @@ image: /vyacheslav-koldovskyy.png
 
 # В'ячеслав Колдовський
 
-- Ph.D, доцент в IT STEP University
+- Ph.D, доцент
 - 20+ років в IT
 - SoftServe Academy Competence Manager
 - Certified Google Cloud Professional Architect, nVidia Generative AI LLMs Associate
-- Ентузіаст Практичного AI
+- Ентузіаст Практичного AI, керівник центру GenAI в IT STEP University
 - Ютубер: [youtube.com/@programmingmentorua](https://www.youtube.com/@programmingmentorua)
 - Блогер: [t.me/programmingmentor](https://t.me/programmingmentor)
 - Лінкедін: [koldovsky](https://www.linkedin.com/in/koldovsky/)
@@ -74,7 +74,7 @@ image: /vyacheslav-koldovskyy.png
 layout: center
 ---
 
-# Чому ми говоримо про агенти?
+# Чому ми говоримо про агентів?
 
 ---
 
@@ -102,18 +102,10 @@ layout: center
 
 ---
 
-# Агент з інструментами
-
-<div class="w-full flex justify-center mt-20">
-  <img src="/how-works-modern-agent.png" class="w-4/5"/>
-</div>
-
----
-
 # Агент з інструментами та пам'яттю
 
 <div class="w-full flex justify-center mt-20">
-  <img src="/how-works-modern-agent-with-memory.png" class="w-4/5"/>
+  <img src="/how-works-agent-memory-tools.png" class="w-4/5"/>
 </div>
 
 ---
@@ -206,10 +198,10 @@ layout: center
 - LangGraph
 - LlamaIndex
 - SmolAgents
-- HumanLayer
 - OpenAI Agents SDK
 - OpenAI Swarm
 - CrewAI
+- HumanLayer
 - n8n
 - ...
 - розробка без фреймворків
@@ -217,6 +209,73 @@ layout: center
 ---
 
 # LangChain
+
+- Фреймворк для LLM-додатків з великою екосистемою інтеграцій.
+- Фокус на лінійних flows.
+- Для агентів часто використовується з LangGraph.
+- Підходить для простих чат-ботів, RAG.
+
+---
+
+# LangGraph
+
+- Оркестрація стано-залежних агентів із підтримкою циклів та багатокрокових планів.
+- Контроль стану, чекпойнтинг, можливість людських втручань.
+- Supervisor для ієрархічних multi-agent систем.
+- Працює автономно або разом з LangChain.
+- Підходить для Agentic RAG.
+
+---
+
+# LlamaIndex
+
+- Фреймворк для RAG/агентів з модулями пам’яті та стану.
+- Workflows – контрольовані багатокрокові процеси.
+- Інструменти для складних документів (парсинг, екстракція).
+- Підходить для knowledge-heavy сценаріїв.
+
+---
+
+# SmolAgents (Hugging Face)
+
+- Мінімалістична бібліотека «агенти, що думають кодом».
+- Пишуть код, виконують, надають відповідь.
+- Простий API, невелика кодова база – швидкий старт.
+- Підтримка «computer use» через керування браузером.
+- Добре для експериментів і локальних моделей.
+
+---
+
+# OpenAI Swarm
+
+- Навчальний/експериментальний фреймворк для координації кількох агентів.
+- Прості примітиви Agent та «handoff».
+- Зручно для прототипів і розуміння патернів координації.
+
+---
+
+# OpenAI Agents SDK
+
+- SDK з мінімальними примітивами; еволюція ідей зі Swarm.
+- Інтеграція з Responses API: web-search, document-search, computer use.
+- Фокус на продакшн-готових інтеграціях у стек OpenAI.
+
+---
+
+# CrewAI
+
+- Python-фреймворк для multi-agent автоматизації без залежності від LangChain.
+- Концепції: Crews, Flows, guardrails, memory, інструменти.
+- Інтеграції, visibility, HITL.
+
+---
+
+# n8n
+
+- No-code/low-code оркестрація з вузлом AI Agent.
+- Агент викликає інструменти та інші агенти як «tools».
+- Підтримка пам’яті, контексту, популярних LLM-провайдерів.
+- Добре для швидких інтеграцій у бізнес-процеси.
 
 ---
 
@@ -308,7 +367,6 @@ RAG - один зі способів вирішення цих проблем.
 
 - Підходить для даних, що рідко змінюються
 - Може бути складно в реалізації і підтримці
-- 
 
 ---
 layout: end
